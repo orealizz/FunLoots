@@ -1,0 +1,27 @@
+ID, отсутствующие в локальных ресурсах FunItems (число занятых слотов)
+event-snowflake	13
+fireball	4
+modificator-feed	1
+ny-shard-angel	2
+ny-shard-bell	2
+ny-shard-bird	1
+ny-shard-blue-ball	1
+ny-shard-candy-cane	3
+ny-shard-ded-moroz	6
+ny-shard-deer	4
+ny-shard-gingerbread	1
+ny-shard-gold-ball	3
+ny-shard-green-ball	4
+ny-shard-lantern	6
+ny-shard-little-star	5
+ny-shard-mitten	2
+ny-shard-moon	4
+ny-shard-owl	1
+ny-shard-pine-cone	4
+ny-shard-red-ball	2
+ny-shard-silver-ball	6
+ny-shard-snegurochka	2
+ny-shard-snowflake	2
+ny-shard-snowman	1
+ny-shard-squirrel	5
+ny-shard-tangerine	1

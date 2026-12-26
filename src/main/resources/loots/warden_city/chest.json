@@ -1,0 +1,1500 @@
+{
+  "lootId": "warden_city/chest",
+  "items": [
+    {
+      "type": "vanilla",
+      "item": "ANVIL",
+      "weight": 2.0408,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "BEACON",
+      "weight": 1.3605,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "BLAZE_ROD",
+      "weight": 2.0408,
+      "properties": {
+        "count": "17~46"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "BLAZE_SPAWN_EGG",
+      "weight": 2.7211,
+      "properties": {
+        "count": "2~3"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "BOLT_ARMOR_TRIM_SMITHING_TEMPLATE",
+      "weight": 3.4014,
+      "properties": {
+        "count": "1~3"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "BOOKSHELF",
+      "weight": 2.0408,
+      "properties": {
+        "count": "43~46"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "BOW",
+      "weight": 0.6803,
+      "properties": {
+        "enchantments": {
+          "power": 4,
+          "punch": 1,
+          "unbreaking": 1
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "CAT_SPAWN_EGG",
+      "weight": 2.7211,
+      "properties": {
+        "count": "3~7"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "CHORUS_FRUIT",
+      "weight": 4.7619,
+      "properties": {
+        "count": "21~54"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "COAST_ARMOR_TRIM_SMITHING_TEMPLATE",
+      "weight": 3.4014,
+      "properties": {
+        "count": "1~3"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "COOKED_MUTTON",
+      "weight": 2.7211,
+      "properties": {
+        "count": "18~55"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "COOKED_PORKCHOP",
+      "weight": 1.3605,
+      "properties": {
+        "count": "19~30"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "CREEPER_HEAD",
+      "weight": 4.0816,
+      "properties": {
+        "count": 2
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "DIAMOND",
+      "weight": 5.4422,
+      "properties": {
+        "count": "34~59"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "DIAMOND_BLOCK",
+      "weight": 0.6803,
+      "properties": {
+        "count": 4
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "DIAMOND_BOOTS",
+      "weight": 1.3605,
+      "properties": {
+        "enchantments": {
+          "feather_falling": 4,
+          "projectile_protection": 4,
+          "protection": 3,
+          "unbreaking": 4
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "DIAMOND_CHESTPLATE",
+      "weight": 3.4014,
+      "properties": {
+        "enchantments": {
+          "fire_protection": 4,
+          "projectile_protection": 4,
+          "protection": 3,
+          "unbreaking": 4
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "DIAMOND_HELMET",
+      "weight": 3.4014,
+      "properties": {
+        "enchantments": {
+          "projectile_protection": 4,
+          "protection": 3,
+          "unbreaking": 4
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "DIAMOND_LEGGINGS",
+      "weight": 3.4014,
+      "properties": {
+        "enchantments": {
+          "fire_protection": 4,
+          "projectile_protection": 4,
+          "protection": 3,
+          "unbreaking": 4
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "DIAMOND_ORE",
+      "weight": 2.0408,
+      "properties": {
+        "count": "1~2"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "DIAMOND_PICKAXE",
+      "weight": 4.7619,
+      "properties": {
+        "enchantments": {
+          "efficiency": "5~6",
+          "fortune": "3~4",
+          "unbreaking": "3~4"
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "DIAMOND_SHOVEL",
+      "weight": 2.0408,
+      "properties": {
+        "enchantments": {
+          "efficiency": 5,
+          "fortune": "3~4",
+          "unbreaking": "3~4"
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "DIAMOND_SWORD",
+      "weight": 3.4014,
+      "properties": {
+        "enchantments": {
+          "bane_of_arthropods": "5~6",
+          "fire_aspect": 1,
+          "looting": "3~4",
+          "sharpness": "5~6",
+          "smite": "5~6",
+          "unbreaking": "3~4",
+          "knockback": "0~1"
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "DISC_FRAGMENT_5",
+      "weight": 2.7211,
+      "properties": {
+        "count": 2
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "DRAGON_BREATH",
+      "weight": 0.6803,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "DRAGON_HEAD",
+      "weight": 1.3605,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "DUNE_ARMOR_TRIM_SMITHING_TEMPLATE",
+      "weight": 2.7211,
+      "properties": {
+        "count": "1~2"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "ECHO_SHARD",
+      "weight": 0.6803,
+      "properties": {
+        "count": 2
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "ELYTRA",
+      "weight": 3.4014,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "EMERALD",
+      "weight": 6.1224,
+      "properties": {
+        "count": "3~15"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "ENCHANTED_BOOK",
+      "weight": 3.4014,
+      "properties": {
+        "stored_enchantments": {
+          "efficiency": 4
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "ENCHANTED_BOOK",
+      "weight": 4.7619,
+      "properties": {
+        "stored_enchantments": {
+          "depth_strider": 4
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "ENCHANTED_BOOK",
+      "weight": 4.0816,
+      "properties": {
+        "stored_enchantments": {
+          "smite": 4
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "ENCHANTED_BOOK",
+      "weight": 3.4014,
+      "properties": {
+        "stored_enchantments": {
+          "fortune": 4
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "ENCHANTED_BOOK",
+      "weight": 2.0408,
+      "properties": {
+        "stored_enchantments": {
+          "looting": 4
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "ENCHANTED_BOOK",
+      "weight": 2.0408,
+      "properties": {
+        "stored_enchantments": {
+          "thorns": 3
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "ENCHANTED_BOOK",
+      "weight": 4.0816,
+      "properties": {
+        "stored_enchantments": {
+          "silk_touch": 1
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "ENCHANTED_BOOK",
+      "weight": 1.3605,
+      "properties": {
+        "stored_enchantments": {
+          "sharpness": 4
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "ENCHANTED_BOOK",
+      "weight": 1.3605,
+      "properties": {
+        "stored_enchantments": {
+          "fortune": 4
+        },
+        "tags": {
+          "minecraft:s": {
+            "BYTE_ARRAY": [
+              -57,
+              -75,
+              23,
+              -87,
+              -27,
+              -102,
+              77,
+              117,
+              -90,
+              108,
+              125,
+              -105,
+              -26,
+              62,
+              30,
+              34
+            ]
+          }
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "ENCHANTED_BOOK",
+      "weight": 2.0408,
+      "properties": {
+        "stored_enchantments": {
+          "unbreaking": 4
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "ENCHANTED_BOOK",
+      "weight": 0.6803,
+      "properties": {
+        "stored_enchantments": {
+          "efficiency": 4
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "ENCHANTED_BOOK",
+      "weight": 0.6803,
+      "properties": {
+        "stored_enchantments": {
+          "bane_of_arthropods": 4
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "ENCHANTED_GOLDEN_APPLE",
+      "weight": 1.3605,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "ENCHANTING_TABLE",
+      "weight": 4.0816,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "END_CRYSTAL",
+      "weight": 2.7211,
+      "properties": {
+        "count": "1~3"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "ENDER_CHEST",
+      "weight": 1.3605,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "ENDER_PEARL",
+      "weight": 4.0816,
+      "properties": {
+        "count": "2~16"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "ENDER_PEARL",
+      "weight": 0.6803,
+      "properties": {
+        "count": 3
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "EXPERIENCE_BOTTLE",
+      "weight": 4.0816,
+      "properties": {
+        "count": "51~61"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "EYE_ARMOR_TRIM_SMITHING_TEMPLATE",
+      "weight": 0.6803,
+      "properties": {
+        "count": 2
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "FERMENTED_SPIDER_EYE",
+      "weight": 4.0816,
+      "properties": {
+        "count": "24~55"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "FIREWORK_ROCKET",
+      "weight": 2.0408,
+      "properties": {
+        "count": "49~61"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "FLOW_ARMOR_TRIM_SMITHING_TEMPLATE",
+      "weight": 2.7211,
+      "properties": {
+        "count": "2~3"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "GHAST_TEAR",
+      "weight": 2.0408,
+      "properties": {
+        "count": "1~4"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "GOLD_INGOT",
+      "weight": 2.7211,
+      "properties": {
+        "count": "17~53"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "GOLDEN_APPLE",
+      "weight": 2.7211,
+      "properties": {
+        "count": "6~15"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "GOLDEN_CARROT",
+      "weight": 0.6803,
+      "properties": {
+        "count": 59
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "GUNPOWDER",
+      "weight": 5.4422,
+      "properties": {
+        "count": "1~63"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "HONEY_BOTTLE",
+      "weight": 3.4014,
+      "properties": {
+        "count": "4~13"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "HOST_ARMOR_TRIM_SMITHING_TEMPLATE",
+      "weight": 3.4014,
+      "properties": {
+        "count": "1~3"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "IRON_INGOT",
+      "weight": 2.0408,
+      "properties": {
+        "count": "12~40"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "LEATHER",
+      "weight": 2.7211,
+      "properties": {
+        "count": "8~57"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "MUSIC_DISC_OTHERSIDE",
+      "weight": 2.7211,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "NAME_TAG",
+      "weight": 2.0408,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "NAUTILUS_SHELL",
+      "weight": 2.0408,
+      "properties": {
+        "count": "1~5"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "NETHER_STAR",
+      "weight": 4.0816,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "NETHERITE_AXE",
+      "weight": 4.7619,
+      "properties": {
+        "enchantments": {
+          "efficiency": 6,
+          "fortune": "3~4",
+          "unbreaking": "3~4"
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "NETHERITE_BOOTS",
+      "weight": 1.3605,
+      "properties": {
+        "enchantments": {
+          "feather_falling": 4,
+          "projectile_protection": 4,
+          "protection": 4,
+          "unbreaking": 4
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "NETHERITE_CHESTPLATE",
+      "weight": 0.6803,
+      "properties": {
+        "enchantments": {
+          "fire_protection": 4,
+          "projectile_protection": 4,
+          "protection": 4,
+          "unbreaking": 4
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "NETHERITE_HELMET",
+      "weight": 2.0408,
+      "properties": {
+        "enchantments": {
+          "projectile_protection": 4,
+          "protection": 4,
+          "unbreaking": 4
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "NETHERITE_INGOT",
+      "weight": 4.0816,
+      "properties": {
+        "count": "2~3"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "NETHERITE_LEGGINGS",
+      "weight": 3.4014,
+      "properties": {
+        "enchantments": {
+          "fire_protection": 4,
+          "projectile_protection": 4,
+          "protection": 4,
+          "unbreaking": 4
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "NETHERITE_PICKAXE",
+      "weight": 3.4014,
+      "properties": {
+        "enchantments": {
+          "efficiency": "5~6",
+          "fortune": "3~4",
+          "unbreaking": "3~4"
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "NETHERITE_SCRAP",
+      "weight": 1.3605,
+      "properties": {
+        "count": "8~9"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "NETHERITE_SHOVEL",
+      "weight": 2.0408,
+      "properties": {
+        "enchantments": {
+          "efficiency": 6,
+          "fortune": "3~4",
+          "unbreaking": "3~4"
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "NETHERITE_SWORD",
+      "weight": 0.6803,
+      "properties": {
+        "enchantments": {
+          "bane_of_arthropods": 6,
+          "fire_aspect": 1,
+          "looting": 4,
+          "sharpness": 6,
+          "smite": 5,
+          "unbreaking": 3
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "OBSIDIAN",
+      "weight": 1.3605,
+      "properties": {
+        "count": 64
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "OMINOUS_TRIAL_KEY",
+      "weight": 0.6803,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "PIGLIN_SPAWN_EGG",
+      "weight": 0.6803,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "PUFFERFISH",
+      "weight": 0.6803,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "REINFORCED_DEEPSLATE",
+      "weight": 2.7211,
+      "properties": {
+        "count": "4~11"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "RIB_ARMOR_TRIM_SMITHING_TEMPLATE",
+      "weight": 0.6803,
+      "properties": {
+        "count": 2
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "SCULK",
+      "weight": 5.4422,
+      "properties": {
+        "count": "8~15"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "SCULK_SENSOR",
+      "weight": 6.1224,
+      "properties": {
+        "count": "2~3"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "SENTRY_ARMOR_TRIM_SMITHING_TEMPLATE",
+      "weight": 1.3605,
+      "properties": {
+        "count": "1~3"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "SHAPER_ARMOR_TRIM_SMITHING_TEMPLATE",
+      "weight": 0.6803,
+      "properties": {
+        "count": 3
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "SHULKER_SHELL",
+      "weight": 5.4422,
+      "properties": {
+        "count": "1~5"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "SHULKER_SPAWN_EGG",
+      "weight": 3.4014,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "SILENCE_ARMOR_TRIM_SMITHING_TEMPLATE",
+      "weight": 2.0408,
+      "properties": {
+        "count": 2
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "SKELETON_SKULL",
+      "weight": 3.4014,
+      "properties": {
+        "count": "1~2"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "SKELETON_SPAWN_EGG",
+      "weight": 4.0816,
+      "properties": {
+        "count": "2~3"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "SNOUT_ARMOR_TRIM_SMITHING_TEMPLATE",
+      "weight": 0.6803,
+      "properties": {
+        "count": 3
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "SPIRE_ARMOR_TRIM_SMITHING_TEMPLATE",
+      "weight": 2.0408,
+      "properties": {
+        "count": "2~3"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "TIDE_ARMOR_TRIM_SMITHING_TEMPLATE",
+      "weight": 2.0408,
+      "properties": {
+        "count": "1~3"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "TNT",
+      "weight": 2.7211,
+      "properties": {
+        "count": "1~6"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "TOTEM_OF_UNDYING",
+      "weight": 0.6803,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "TRIAL_KEY",
+      "weight": 4.0816,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "TRIDENT",
+      "weight": 2.0408,
+      "properties": {
+        "enchantments": {
+          "loyalty": "0~2",
+          "unbreaking": "1~2"
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "TRIDENT",
+      "weight": 0.6803,
+      "properties": {
+        "enchantments": {
+          "loyalty": 1,
+          "unbreaking": 2
+        },
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "VEX_ARMOR_TRIM_SMITHING_TEMPLATE",
+      "weight": 0.6803,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "VEX_SPAWN_EGG",
+      "weight": 2.7211,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "VILLAGER_SPAWN_EGG",
+      "weight": 2.7211,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "VINDICATOR_SPAWN_EGG",
+      "weight": 2.7211,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "WHITE_BANNER",
+      "weight": 0.6803,
+      "properties": {
+        "count": 3
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "WILD_ARMOR_TRIM_SMITHING_TEMPLATE",
+      "weight": 2.0408,
+      "properties": {
+        "count": "1~3"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "WITHER_ROSE",
+      "weight": 3.4014,
+      "properties": {
+        "count": "1~3"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "WITHER_SKELETON_SKULL",
+      "weight": 2.0408,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "ZOMBIE_HEAD",
+      "weight": 3.4014,
+      "properties": {
+        "count": "1~2"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "ZOMBIE_SPAWN_EGG",
+      "weight": 2.0408,
+      "properties": {
+        "count": "1~2"
+      }
+    },
+    {
+      "type": "vanilla",
+      "item": "ZOMBIE_VILLAGER_SPAWN_EGG",
+      "weight": 1.3605,
+      "properties": {
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 2.0408,
+      "properties": {
+        "identifier": "arrow-agony",
+        "count": "25~29"
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 2.0408,
+      "properties": {
+        "identifier": "arrow-blood",
+        "count": "29~31"
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 6.8027,
+      "properties": {
+        "identifier": "arrow-freeze",
+        "count": "24~30"
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 8.1633,
+      "properties": {
+        "identifier": "arrow-light",
+        "count": "24~31"
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 1.3605,
+      "properties": {
+        "identifier": "arrow-rejuvenation",
+        "count": "24~30"
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 4.0816,
+      "properties": {
+        "identifier": "arrow-zeus",
+        "count": "25~30"
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 3.4014,
+      "properties": {
+        "identifier": "creeper-egg",
+        "count": "1~2"
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 4.0816,
+      "properties": {
+        "identifier": "desorientation",
+        "count": "1~5"
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 8.8435,
+      "properties": {
+        "identifier": "event-snowflake",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 2.0408,
+      "properties": {
+        "identifier": "exp-bottle-30",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 3.4014,
+      "properties": {
+        "identifier": "exp-bottle-50",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 2.7211,
+      "properties": {
+        "identifier": "fireball",
+        "count": "1~2"
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 2.0408,
+      "properties": {
+        "identifier": "freezeball",
+        "count": "1~3"
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 0.6803,
+      "properties": {
+        "identifier": "godsaura",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 0.6803,
+      "properties": {
+        "identifier": "krush-pickaxe",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 0.6803,
+      "properties": {
+        "identifier": "modificator-ad",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 0.6803,
+      "properties": {
+        "identifier": "modificator-feed",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 1.3605,
+      "properties": {
+        "identifier": "modificator-fly",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 1.3605,
+      "properties": {
+        "identifier": "ny-shard-angel",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 1.3605,
+      "properties": {
+        "identifier": "ny-shard-bell",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 0.6803,
+      "properties": {
+        "identifier": "ny-shard-bird",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 0.6803,
+      "properties": {
+        "identifier": "ny-shard-blue-ball",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 2.0408,
+      "properties": {
+        "identifier": "ny-shard-candy-cane",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 4.0816,
+      "properties": {
+        "identifier": "ny-shard-ded-moroz",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 2.7211,
+      "properties": {
+        "identifier": "ny-shard-deer",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 0.6803,
+      "properties": {
+        "identifier": "ny-shard-gingerbread",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 2.0408,
+      "properties": {
+        "identifier": "ny-shard-gold-ball",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 2.7211,
+      "properties": {
+        "identifier": "ny-shard-green-ball",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 4.0816,
+      "properties": {
+        "identifier": "ny-shard-lantern",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 3.4014,
+      "properties": {
+        "identifier": "ny-shard-little-star",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 1.3605,
+      "properties": {
+        "identifier": "ny-shard-mitten",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 2.7211,
+      "properties": {
+        "identifier": "ny-shard-moon",
+        "count": "1~2"
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 0.6803,
+      "properties": {
+        "identifier": "ny-shard-owl",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 2.7211,
+      "properties": {
+        "identifier": "ny-shard-pine-cone",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 1.3605,
+      "properties": {
+        "identifier": "ny-shard-red-ball",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 4.0816,
+      "properties": {
+        "identifier": "ny-shard-silver-ball",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 1.3605,
+      "properties": {
+        "identifier": "ny-shard-snegurochka",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 1.3605,
+      "properties": {
+        "identifier": "ny-shard-snowflake",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 0.6803,
+      "properties": {
+        "identifier": "ny-shard-snowman",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 3.4014,
+      "properties": {
+        "identifier": "ny-shard-squirrel",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 0.6803,
+      "properties": {
+        "identifier": "ny-shard-tangerine",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 7.483,
+      "properties": {
+        "identifier": "potion-assassin",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 3.4014,
+      "properties": {
+        "identifier": "potion-holy-water",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 2.7211,
+      "properties": {
+        "identifier": "potion-paladin",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 6.1224,
+      "properties": {
+        "identifier": "potion-popper",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 4.0816,
+      "properties": {
+        "identifier": "potion-radiation",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 0.6803,
+      "properties": {
+        "identifier": "sheerdust",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 8.8435,
+      "properties": {
+        "identifier": "silver",
+        "count": "17~31"
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 0.6803,
+      "properties": {
+        "identifier": "sphere-haosa",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 0.6803,
+      "properties": {
+        "identifier": "sphere-satira",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 2.7211,
+      "properties": {
+        "identifier": "stratum",
+        "count": "1~3"
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 9.5238,
+      "properties": {
+        "identifier": "tnt-tier-black",
+        "count": "1~2"
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 4.0816,
+      "properties": {
+        "identifier": "tnt-tier-white",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 4.7619,
+      "properties": {
+        "identifier": "trap",
+        "count": "1~3"
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 0.6803,
+      "properties": {
+        "identifier": "weaponskin-dragon",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 2.0408,
+      "properties": {
+        "identifier": "weaponskin-inevitable",
+        "count": 1
+      }
+    },
+    {
+      "type": "funitems",
+      "weight": 3.4014,
+      "properties": {
+        "identifier": "weaponskin-singular",
+        "count": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+name: FunLoots
+version: '${version}'
+main: su.funtime.loots.FunLoots
+api-version: '26.3'
+depend: [FunLibrary, FunItems]
+commands:
+  funloots:
+    description: Управление таблицами наград
+permissions:
+  funloots.admin:
+    default: op
+    children:
+      funloots.reload: true
+      funloots.create: true
+      funloots.delete: true
+      funloots.give: true
+  funloots.reload: {default: op}
+  funloots.create: {default: op}
+  funloots.delete: {default: op}
+  funloots.give: {default: op}
